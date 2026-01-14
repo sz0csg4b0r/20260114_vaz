@@ -1,0 +1,3 @@
+Készíts programot, mely egy bekért vezetéknévből, keresztnévből, és egy születési évből készít egy felhasználónevet!
+A karakterek legyenek nagybetűsek!
+A felhasználónév kialakítása úgy történjen, hogy a nevek első három karakteréből és az évszám utolsó két számából alakítja ki a minta szerint!

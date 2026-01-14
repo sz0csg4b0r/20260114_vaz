@@ -1,0 +1,4 @@
+Mentsd el az előző programot másként, és változatasd meg a következőképpen:
+A program elején az üres lista neve legyen: szamok
+A feltöltést függvénnyel old meg! A függvény neve legyen: feltölt()!
+Az, hogy mekkora legyen a lista mérete azt a felhasználó adja meg!

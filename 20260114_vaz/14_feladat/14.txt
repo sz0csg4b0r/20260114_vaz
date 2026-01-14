@@ -1,0 +1,1 @@
+Készíts programot, melyben egy „nevek” nevű tömbben tárolsz öt keresztnevet, melyeket azután kiíratsz névsorban a minta szerint!

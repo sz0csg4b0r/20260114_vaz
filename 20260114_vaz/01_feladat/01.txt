@@ -1,0 +1,2 @@
+Készíts programot, mellyel feltöltesz egy 10 elemű listát véletlen 1 és
+100 közötti egész számokkal!

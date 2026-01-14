@@ -1,0 +1,2 @@
+Készíts egy programot, amely a felhasználó által megadott mondatról a 
+mondatvégi jel alapján eldönti milyen fajtájú! (kijelentő, kérdő, felkiáltó / felszólító / óhajtó)

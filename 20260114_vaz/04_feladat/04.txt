@@ -1,0 +1,4 @@
+Készíts egy programot, melyben függvénnyel létrehozol egy 10 (lista_a) 
+és egy 5 elemű (lista_b) tömböt!
+Majd egy harmadik tömbben (lista_c) összeadod a két tömb tartalmát!
+Végül rendezed a harmadik tömböt a minta szerint!

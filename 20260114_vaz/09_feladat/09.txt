@@ -1,0 +1,2 @@
+Készíts programot, melyben egy tömbben generálsz 10000 darab kockadobást!
+Majd megszámoltatod, hogy abból hány darab volt 6-os!

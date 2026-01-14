@@ -1,0 +1,3 @@
+Készíts programot, melyben függvénnyel generálsz egy 10 elemű listába véletlen
+ számokat 1 és 100 között!
+Majd a lista elemeit add össze és írasd ki a képernyőre a minta szerint!

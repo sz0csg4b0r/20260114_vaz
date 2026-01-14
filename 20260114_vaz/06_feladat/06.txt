@@ -1,0 +1,3 @@
+Készíts programot, amely nulla végjelig bekér egész számokat, amiket listába helyez!
+Majd a végjel után kiírja a listát és a beírt számok átlagát a minta szerint!
+A nulla végjelet ne számolja bele az átlagba!

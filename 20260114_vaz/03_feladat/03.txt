@@ -1,0 +1,3 @@
+Mentsd el az előző programot másként, és egészítsed ki a következőképpen:
+A minta szerint először rendezd növekvő sorba a listát!
+Majd írasd ki a legkisebb és a legnagyobb számot!

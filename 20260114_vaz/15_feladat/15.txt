@@ -1,0 +1,2 @@
+Készítsél programot, amely bekér egy dátumot! Majd kiíratod, hogy melyik hónap van a dátumban és az melyik évszakban van!
+A feladatot két lista létrehozásával készítsd el (honap, evszak)!
